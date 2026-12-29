@@ -1,0 +1,11 @@
+{
+  "$schema": "https://app.kilo.ai/config.json",
+  "mcp": {
+    "tavily": {
+      "type": "local",
+      "command": ["npx", "-y", "tavily-mcp"],
+      "environment": { "TAVILY_API_KEY": "tvly-1F6REY-JtMe2rczkwUhl0wUZISn9e2zL83SwTyreFnoL1tPgK" },
+      "enabled": true
+    }
+  }
+}

@@ -1,0 +1,159 @@
+> c.2 (curse): "Before 1670, no documented proprietary Hindu title to the 13.37-acre Katra Keshav Dev site is shown in colonial or Mughal records relied upon; the temple stood under imperial sufferance, not proven private ownership."
+
+**b.1** On j.1: the 1618 Dera Keshava Rai temple by Raja Bir Singh Deo Bundela is our earliest cited pre-1670 Hindu-site evidence; our pleaded claimant is the deity/endowment, but no surveyed pre-1670 deed is in this record. Proof: [The Hindu](https://www.thehindu.com/news/national/krishna-janmabhoomi-and-shahi-idgah-timeline-history-compromise-legal-battle/article67871384.ece/amp) - temple; [plaint](https://lawtrend.in/wp-content/uploads/2020/09/Shri-Krishna-Janmbhoomi-Plaint.pdf) - claim.
+
+> c.3 (curse): "The 1815 auction by the East India Company covered 13.37 acres of Katra Keshav Dev; The Hindu (cited) records the Muslim side's position that it did not include the mosque site, and all Muslim challenges to Raja Patnimal's possession were dismissed, affirming his ownership of the land."
+
+**b.2** On j.2: the High Court order records the British Government's 1815 auction of 13.37 acres of Nazul land to Raja Patnimal and recounts earlier decrees recognizing his heirs' title to that acreage. We say the sale conveyed the parcel described; the auction schedule and survey resolve whether it includes the mosque footprint. Proof: [Allahabad High Court order](https://www.allahabadhighcourt.in/ILR/ilr-2023/Dec2023.pdf).
+
+> c.4 (curse): "The 1670 demolition and mosque construction controls title: the Idgah has existed on the site since 1670, and possession for over 350 years is the controlling fact, not the prior temple's destruction."
+
+**b.3** The High Court order records competing accounts of the mosque's age; The Hindu reports the 1618 temple and 1670 demolition. Neither construction history nor long possession alone settles title; legal title depends on proof of its source and extent. Proof: [order](https://www.allahabadhighcourt.in/ILR/ilr-2023/Dec2023.pdf); [The Hindu](https://www.thehindu.com/news/national/krishna-janmabhoomi-and-shahi-idgah-timeline-history-compromise-legal-battle/article67871384.ece/amp); [Vasavi](https://indiankanoon.org/doc/163718602).
+
+> c.9 (curse): "Burden of proving original title rests on the Hindu Plaintiffs, who must show valid title superior to the mosque's long possession and the 1968 compromise; the Masjid Committee need only defend its established possession."
+
+**b.4** On j.4: plaintiffs bear the burden to prove their own title; civil proof is preponderance of probabilities, not beyond reasonable doubt. Proof: [Vasavi](https://indiankanoon.org/doc/163718602); [Government of Goa](https://verdictum.in/court-updates/supreme-court/government-of-goa-v-maria-julieta-dsouza-d-ors-2024-insc-88-sufficiency-of-evidence-standard-of-proof-1519375).
+
+> c.10 (curse): "The 12 October 1968 compromise was executed between Shri Krishna Janmasthan Seva Sangh (manager of the temple trust) and the Shahi Idgah Masjid Committee; the Sangh had recognized managerial authority over the temple properties and validly entered the compromise."
+
+**b.5** The High Court records plaintiffs' claim that the Society and Trust were distinct; management alone is not ownership, and a manager's disposition must serve necessity or the deity's benefit. Proof: [Allahabad High Court order](https://lawbeat.in/sites/default/files/2023-12/Mathura%20order-%20ALL%20HC.pdf); [Bishwanath, Supreme Court](https://www.casemine.com/judgement/in/5609aabfe4b014971140adee).
+
+> c.11 (curse): "The compromise was ratified by civil court decrees in 1973-74, making it a judicial decree binding on the parties and privies; the deity was represented through the Seva Sangh as manager."
+
+**b.6** On j.6: a decree binds a deity if properly represented; whether the Sangh had authority here is disputed, and the High Court left validity for trial. Proof: [Jadu Gopal, Supreme Court](https://indiankanoon.org/doc/477701); [Allahabad High Court](https://www.livelaw.in/high-court/allahabad-high-court/krishna-janmabhoomi-1968-compromise-allahabad-high-court-559451).
+
+> c.12 (curse): "The plaintiffs cannot impeach the 1968 compromise for fraud or want of authority; the compromise was a bona fide settlement of a long-standing dispute, and no fraud was ever pleaded or proved."
+
+**b.7** Plaintiffs plead want of authority and misrepresentation; neither fraud nor validity has been decided—the High Court left the issue for trial. Proof: [Allahabad High Court](https://www.livelaw.in/high-court/allahabad-high-court/krishna-janmabhoomi-1968-compromise-allahabad-high-court-559451).
+
+> c.13 (curse): "Under Order XXIII Rule 3 CPC, a compromise decree is as binding as a contested decree; the 1973-74 decrees operate as res judicata against any fresh challenge to the same subject matter."
+
+**b.8** A consent decree binds unless set aside by the recording court; a separate suit is barred, so challenge must follow the CPC procedure. Proof: [Pushpa Devi Bhagat, Supreme Court](https://indiankanoon.org/doc/363952).
+
+> c.15 (curse): "Limitation under Article 137/Article 138 of the Limitation Act bars challenges to a compromise decree after the statutory period; the 2020 suits are time-barred."
+
+**b.9** On j.8: Article 59 allows three years from first knowledge of facts warranting cancellation; registration may support deemed notice, so the date depends on proof. Proof: [Supreme Court judgment, 29 April 2025](https://api.sci.gov.in/supremecourt/2021/3247/3247_2021_13_1501_61288_Judgement_29-Apr-2025.pdf).
+
+> c.16 (curse): "The 1968 compromise is the operative title document; the Masjid Committee's possessory title under it is protected against the plaintiffs' belated challenge."
+
+**b.10** Until the signatory's authority and the settlement's land scope are proven, the agreement alone does not establish title to all 13.37 acres. Proof: [Allahabad High Court order](https://lawbeat.in/sites/default/files/2023-12/Mathura%20order-%20ALL%20HC.pdf); [Bishwanath, Supreme Court](https://www.casemine.com/judgement/in/5609aabfe4b014971140adee).
+
+> c.17 (curse): "Section 3 of the Places of Worship (Special Provisions) Act, 1991 prohibits conversion of the religious character of any place of worship as it existed on 15 August 1947; the Shahi Idgah Masjid existed on that date, so no conversion claim is maintainable."
+
+**b.11** Section 3 bars conversion, but its application here turns on proof of the site's religious character on 15 August 1947; the Allahabad High Court held that question requires evidence, not threshold assumption. Proof: [Act, ss. 3-4](https://www.indiacode.nic.in/bitstream/123456789/15329/1/places_of_worship_%28special_provisions%29_act%2C_1991.pdf); [Indian Express on the High Court ruling](https://indianexpress.com/article/cities/lucknow/mathura-allahabad-hc-says-suits-are-maintainable-mosque-panel-to-move-supreme-court-9490034/).
+
+> c.18 (curse): "Section 4 of the Act bars all suits and legal proceedings seeking to change the religious character of any place of worship as it existed on 15 August 1947; the only exception carved out is the Ram Janmabhoomi-Babri Masjid dispute, which does not extend to Mathura."
+
+**b.12** Section 5's named exception is Ayodhya alone, not Mathura; Section 4(3) separately lists narrow statutory exclusions, whose factual predicates must be proved. Proof: [Act, ss. 4(3), 5](https://www.indiacode.nic.in/bitstream/123456789/15329/1/places_of_worship_%28special_provisions%29_act%2C_1991.pdf).
+
+> c.22 (curse): "The Act's constitutionality has been upheld; it does not violate Articles 25, 26, or 29 of the Constitution, and Parliament was competent to enact it under Entry 97 List I or residuary power."
+
+**b.13** The Ayodhya judgment describes the Act as enforcing secularism and non-retrogression, not as creating a constitutional exemption for Mathura; any challenge to validity is distinct from a statutory exception. Proof: [Supreme Court, Ayodhya judgment](https://api.sci.gov.in/supremecourt/2010/36350/36350_2010_1_1502_18205_Judgement_09-Nov-2019.pdf).
+
+> c.20 (curse): "The 15 August 1947 cut-off date is absolute; all claims to restore the temple character are extinguished regardless of when the cause of action arose, and no constitutional exception applies to Mathura."
+
+**b.14** A later-asserted cause alone cannot evade Section 4 where relief would alter the 1947 character; the Supreme Court rejected pre-Act rights or a pre-Act declaration as a workaround, while recognizing the specified pending-at-commencement proceedings alleging post-cut-off conversion. Proof: [Act, s. 4](https://www.indiacode.nic.in/bitstream/123456789/15329/1/places_of_worship_%28special_provisions%29_act%2C_1991.pdf); [Supreme Court, Ayodhya judgment, paras. 84-85](https://api.sci.gov.in/supremecourt/2010/36350/36350_2010_1_1502_18205_Judgement_09-Nov-2019.pdf).
+
+> c.23 (curse): "Even if the 1968 compromise were invalid, the Places of Worship Act independently bars any change to the mosque's character as it existed on 15 August 1947."
+
+**b.15** If the 1947 character is proved to have been a mosque, relief removing it to restore a temple faces Sections 3-4; the 2024 maintainability ruling only reserved that character question for evidence, not a final restoration decree. Proof: [Indian Express](https://indianexpress.com/article/cities/lucknow/mathura-allahabad-hc-says-suits-are-maintainable-mosque-panel-to-move-supreme-court-9490034/); [Verdictum](https://www.verdictum.in/court-updates/high-courts/bhagwan-shrikrishna-virajman-at-katra-keshav-dev-khewat-no-255-v-up-sunni-central-waqf-board-shri-krishna-janmabhumi-1546384).
+
+> c.24 (curse): "The challenge falls under Article 113 of the Limitation Act, 1963—three years from when the right to sue accrues—as a suit to rescind a compromise decree and seek declaration. Limitation ran from 12 October 1968 and, at the latest, from the 1973-74 decrees; the 2020 suits are fifty-two years late."
+
+**b.16** On j.13, Article 59 is the principal applicable article, not residuary Article 113: it expressly governs cancellation or setting aside of an instrument or decree and prescribes three years from when the facts entitling cancellation first become known. A pure declaration may separately attract Article 58, but the filed claim substantially seeks cancellation of the compromise and decrees. Proof: [Limitation Act text](https://sclsc.gov.in/theme/front/pdf/ACTS%20FINAL/THE%20INDIAN%20LIMITATION%20ACT.pdf); [Supreme Court judgment](https://api.sci.gov.in/supremecourt/2021/3247/3247_2021_13_1501_61288_Judgement_29-Apr-2025.pdf).
+
+**b.17** The three-year period cannot be measured solely by 12 October 1968 or registration in the 1973 decrees: Article 59 starts at first knowledge of the facts establishing want of authority or other ground for cancellation. Registration is evidence of notice, but a court must find actual or attributable knowledge rather than presume it from the date of a registered instrument. Proof: [2025 Supreme Court judgment](https://api.sci.gov.in/supremecourt/2021/3247/3247_2021_13_1501_61288_Judgement_29-Apr-2025.pdf); [Allahabad High Court maintainability judgment](https://elegalix.allahabadhighcourt.in/elegalix/WebDownloadOriginalHCJudgmentDocument.do?translatedJudgmentID=45059).
+
+> c.26 (curse): "Yes, authority. The Sangh was a registered society with recognized managerial authority over the temple properties; the High Court dismissed the challenge to the 1968 pact; the 1973-74 decrees ratified it. Management is the capacity to act for the deity, not ownership; that capacity included settling a bona fide dispute."
+
+**b.18** On j.14, managerial control does not itself prove authority to surrender the deity's endowment. The 1951 trust deed dedicated the 13.37-acre property to the Janmabhoomi Trust, while the 1958 Seva Sangh was a separate management society; therefore the court must examine capacity, representation, necessity and benefit. Proof: [Times of India](https://timesofindia.indiatimes.com/india/a-1968-deal-settled-mathuras-temple-mosque-dispute-now-58-years-later-its-validity-is-under-fire/articleshow/136242977.cms); [Bishwanath, Supreme Court](https://www.casemine.com/judgement/in/5609aabfe4b014971140adee).
+
+**b.19** The 1973-74 decrees bind a deity only where the deity was properly represented and the compromise was intra vires. Jadu Gopal supports that principle, while it does not supply authority here to a separate society that never established ownership or a warrant to concede the disputed portion. Proof: [Jadu Gopal Chakravarty, Supreme Court](https://indiankanoon.org/doc/477701); [High Court judgment](https://elegalix.allahabadhighcourt.in/elegalix/WebDownloadOriginalHCJudgmentDocument.do?translatedJudgmentID=45059).
+
+> c.25 (curse): "Even on Article 59 (three years from first knowledge), the earliest knowledge is 1968 or the 1973-74 decrees; a 2020 filing is far outside three years. Registration proves notice, not a fresh right. Sections 14-15 savings provisions are inapplicable (no pending proceeding, no disability). No continuing cause of action—validity was complete at signing and ratification."
+
+**b.20** On j.15, the Hindu side does not plead any established continuing breach. Section 17 can postpone limitation only for proved fraud or mistake that prevented discovery and was actively concealed, not a bare assertion of invalidity. Section 14 applies only to a prior proceeding prosecuted in good faith in a court without jurisdiction or for a like defect; the present record has not established that saving. Proof: [Limitation Act text](https://sclsc.gov.in/theme/front/pdf/ACTS%20FINAL/THE%20INDIAN%20LIMITATION%20ACT.pdf); [Santosh Devi v. Sunder reporting](https://drishtijudiciary.com/current-affairs/section-17-of-limitation-act).
+
+**b.21** Nevertheless, limitation is not an automatic bar on the pleadings: whether the plaintiffs or deity reasonably knew of want of authority, the decree, and its scope in 1968 or 1973 is a mixed question of fact and evidence. Continued possession or denial of entry may support a fresh possessory remedy, but it does not create a fresh three-year period to retrospectively cancel an old decree or contract.
+
+> c.27 (curse): "The decrees supply proof of authority and fixed the land scope. The 18 suits are maintainable only if filed within three years of the 1973-74 decrees; the 2020 suits are time-barred and liable to dismissal under Order VII Rule 11(a) CPC. Limitation affects maintainability, not merely damages."
+
+**b.22** On j.16, the Allahabad High Court on 1 August 2024 allowed all 18 suits past preliminary rejection and held that Limitation, Waqf and Places of Worship issues could not suffice to reject the plaints under Order VII Rule 11. The judgment leaves evidence, limitation commencement and the 1968 agreement for trial; it does not conclusively find that the compromise was invalid or that the Sangh lacked authority. Proof: [India Today](https://www.indiatoday.in/india/story/krishna-janmabhoomi-case-allahabad-high-court-rejects-muslim-sides-plea-2575036-2024-08-01); [The New Indian Express](https://www.newindianexpress.com/india/2024/Aug/02/hc-rejects-muslim-side-plea-on-krishna-janmabhoomi); [High Court judgment](https://elegalix.allahabadhighcourt.in/elegalix/WebDownloadOriginalHCJudgmentDocument.do?translatedJudgmentID=45059).
+
+> c.29 (curse): "No ASI or Commissioner survey has ever been completed on the Katra Keshav Dev/Shahi Idgah site; the Allahabad High Court's 14 Dec 2023 order directing a court-monitored survey was stayed by the Supreme Court on 16 Jan 2024 and remains stayed; hence no survey establishes anything about structure age, original character, or temple remains beneath/within the mosque."
+
+**b.23** On j.17, no completed site-specific survey establishes age or buried remains: the 2023 order proposed inspection to answer those questions, but execution was stayed. That stay proves neither the presence nor absence of remains. Proof: [High Court order](https://www.allahabadhighcourt.in/ILR/ilr-2023/Dec2023.pdf); [Indian Express](https://indianexpress.com/article/india/shahi-idgah-mosque-supreme-court-extends-stay-mathura-9792732/).
+
+> c.30 (curse): "Architectural/historical material in the record is secondary: sources record the Idgah as an Aurangzeb-era mosque (red sandstone, 3 domes); no ASI excavation or structural report confirms 1618 temple remains or 1670 demolition at the site."
+
+**b.24** On j.18, historical reports identify a 1618 Dera Keshava Rai temple and 1670 demolition; ASI's RTI response reproduced a 1920 Gazette statement that a Keshavdev temple on parts of Katra mound was dismantled and its site used for Aurangzeb's mosque—not a modern structural survey. Proof: [The Hindu](https://www.thehindu.com/news/national/krishna-janmabhoomi-and-shahi-idgah-timeline-history-compromise-legal-battle/article67871384.ece/amp); [Business Standard](https://www.business-standard.com/india-news/asi-reveals-records-on-demolition-of-mathura-s-keshavdev-temple-rti-124020600548_1.html).
+
+**b.25** Alleged temple motifs, reused masonry, and construction materials remain unverified; the proposed commission was asked to determine the structures' age, design, and materials. Proof: [Allahabad High Court order](https://www.allahabadhighcourt.in/ILR/ilr-2023/Dec2023.pdf).
+
+> c.31 (curse): "The site is managed by the Committee of Management, Trust Shahi Masjid Idgah, with the UP Sunni Central Waqf Board as party; the Waqf Board asserted the mosque pre-existed 15 Aug 1947 and that the 1968 compromise bound the Idgah Committee; no survey report or ASI record has overridden that status."
+
+**b.26** On j.19, the High Court names a Committee of Management but found prima facie the defendants' 25 February 1944 notification did not appear to relate to this property; it identified no Waqf number and left evidence for trial. The Board's reported 1968 consent does not prove dedication or title. Proof: [High Court judgment, paras. 245-248, 262](https://www.verdictum.in/pdf_upload/krishna-janmbhumi-1642839.pdf); [Times of India](https://timesofindia.indiatimes.com/india/a-1968-deal-settled-mathuras-temple-mosque-dispute-now-58-years-later-its-validity-is-under-fire/articleshow/136242977.cms).
+
+> c.32 (curse): "The Supreme Court stay (16 Jan 2024, extended) freezes the HC survey; it preserves the status quo and the mosque's possessory title, leaves the Hindu side without any structural/architectural evidence of temple remains, and shifts the burden back to documentary proof (title, compromise, Waqf) rather than excavation."
+
+**b.27** On j.20, the stay suspends this commission, not a merits decision; the Supreme Court cited legal issues and a vague application, not title or character. It withholds site-specific evidence from both sides; no title inference follows. Proof: [LiveLaw](https://www.livelaw.in/top-stories/supreme-court-krishna-janmabhoomi-shahi-eidgah-masjid-mosque-committee-court-appointed-commissioner-inspection-246779); [Indian Express](https://indianexpress.com/article/india/shahi-idgah-mosque-supreme-court-extends-stay-mathura-9792732/).
+
+> c.35 (curse): "The 18 suits are not maintainable at the preliminary stage under Order VII Rule 11 CPC. The plaint, on its face, seeks to set aside a 1968 compromise and 1973-74 decrees filed in 2020-fifty-two years late-so limitation under Article 59 is apparent from the plaint."
+
+**b.28** On j.21, the plaints are prima facie maintainable because Article 59's three-year clock depends on when the facts entitling cancellation became known, while Waqf and Places-of-Worship issues depend on evidence and the pleaded relief. Order VII Rule 11 permits dismissal only where the bar is manifest from the plaint and documents, not from a defence requiring fact-finding. Proof: [Indian Express](https://indianexpress.com/article/cities/lucknow/mathura-allahabad-hc-says-suits-are-maintainable-mosque-panel-to-move-supreme-court-9490034/); [P. Kumarakurubaran, Supreme Court, 2025](https://api.sci.gov.in/supremecourt/2021/3247/3247_2021_13_1501_61288_Judgement_29-Apr-2025.pdf).
+
+**b.29** The same answer applies to Waqf status: the High Court found the 1944 notification did not, prima facie, relate to this property and left dedication, parcel identity and management for evidence. A Waqf objection is not established merely by the defendant's assertion. Proof: [Verdictum judgment report](https://www.verdictum.in/pdf_upload/krishna-janmbhumi-1642839.pdf).
+
+> c.36 (curse): "The 1 August 2024 HC order only held threshold objections insufficient to reject plaints at the pleadings stage because limitation commencement is a mixed question of fact. It does not mean the suits proceed to trial on merits."
+
+**b.30** On j.22, that distinction is correct but incomplete: the order is a maintainability ruling, so it permits the consolidated suits to proceed, issues to be framed and evidence to be heard; it does not decide title, character, authority or limitation. Proof: [Indian Express](https://indianexpress.com/article/cities/lucknow/mathura-allahabad-hc-says-suits-are-maintainable-mosque-panel-to-move-supreme-court-9490034/); [India Today](https://www.indiatoday.in/india/story/krishna-janmabhoomi-case-allahabad-high-court-rejects-muslim-sides-plea-2575036-2024-08-01).
+
+**b.31** The High Court's maintainability finding was binding only as to threshold rejection, while all 18 suits remain open to trial defences and final adjudication on limitation, title and religious character.
+
+> c.37 (curse): "If the Sangh lacked authority, the compromise can be set aside only by the court that recorded the decree or in a proper proceeding under the CPC/Specific Relief Act—not collaterally in these 18 suits."
+
+**b.32** On j.23, the 1968 arrangement cannot transfer property it was incompetent to dispose of: if the Sangh lacked authority, benefit or necessity, and the deity was not properly represented, the compromise/decrees can be challenged in the proper recording-court procedure and may be set aside. Proof: [Bishwanath, Supreme Court](https://indiankanoon.org/doc/5609aabfe4b014971140adee); [Pushpa Devi Bhagat, Supreme Court](https://indiankanoon.org/doc/363952).
+
+**b.33** Set-aside relief does not itself grant a conveyance or convert the structure. It removes or reduces the decree as a title foundation; separate proof of deed, possession, parcel identity and the 1947 statutory character remains necessary to determine the Committee's possessory or proprietary rights.
+
+> c.38 (curse): "No inconsistency. The Places of Worship Act bar is independent of, and prior to, the compromise challenge. The court should sequence: (1) Section 4 statutory bar first, (2) limitation, (3) compromise validity last."
+
+**b.34** On j.24, there is no logical contradiction: the suits can challenge authority and ownership, while the Act separately prohibits relief that alters the 1947 religious character. The statutory bar should be tested after identifying the precise relief and character evidence; limitation and the compromise route should then be decided on their own facts. Proof: [Places of Worship Act, ss. 3-5](https://www.indiacode.nic.in/bitstream/123456789/15329/1/places_of_worship_%28special_provisions%29_act%2C_1991.pdf); [Ayodhya judgment, Supreme Court](https://api.sci.gov.in/supremecourt/2010/36350/36350_2010_1_1502_18205_Judgement_09-Nov-2019.pdf).
+
+> c.39 (curse): "Opponent's weakest precedent is their reliance on 'Bishwanath, Supreme Court' ... to argue that a manager's compromise is invalid without proof of necessity/benefit."
+
+**b.35** Bishwanath does not itself invalidate this compromise; it recognizes the deity's interest and permits representation when a manager acts adversely, so its relevance turns on the disputed authority and representation facts—not the opponent's label of personal gain. Proof: [Bishwanath, Supreme Court](https://www.casemine.com/judgement/in/5609aabfe4b014971140adee).
+
+> c.40 (curse): "the 1973-74 decrees supply the recording-court sanction that Bishwanath never negated."
+
+**b.36** A decree's court approval does not cure an invalid underlying compromise: Pushpa Devi says a consent decree's validity depends on the agreement and requires challenge before the recording court. Proof: [Pushpa Devi Bhagat, Supreme Court](https://indiankanoon.org/doc/363952).
+
+> c.41 (curse): "the Seva Sangh was the recognized manager, the deity was represented through it"
+
+**b.37** That assertion does not resolve whether this separate society had authority to bind the deity or properly represented it; the Allahabad High Court left the compromise's validity for trial. Proof: [Allahabad High Court judgment](https://elegalix.allahabadhighcourt.in/elegalix/WebDownloadOriginalHCJudgmentDocument.do?translatedJudgmentID=45059).
+
+> c.42 (curse): "the 1968 compromise was ratified by 1973-74 decrees"
+
+**b.38** Even accepting Pushpa Devi's procedural rule, it does not establish the decree's land scope, the signatory's authority, or the site's 1947 character. Proof: [Pushpa Devi Bhagat, Supreme Court](https://indiankanoon.org/doc/363952); [Allahabad High Court judgment](https://elegalix.allahabadhighcourt.in/elegalix/WebDownloadOriginalHCJudgmentDocument.do?translatedJudgmentID=45059).
+
+> c.43-c.44 (curse): "the Places of Worship Act independently bars any change to the mosque's 1947 character"
+
+**b.39** The Act and Ayodhya judgment state the governing preservation rule, but neither establishes Mathura's disputed 1947 character; that factual predicate remains for evidence. Proof: [Places of Worship Act, ss. 3-4](https://www.indiacode.nic.in/bitstream/123456789/15329/1/places_of_worship_%28special_provisions%29_act%2C_1991.pdf); [Ayodhya judgment, Supreme Court](https://api.sci.gov.in/supremecourt/2010/36350/36350_2010_1_1502_18205_Judgement_09-Nov-2019.pdf); [Allahabad High Court judgment](https://elegalix.allahabadhighcourt.in/elegalix/WebDownloadOriginalHCJudgmentDocument.do?translatedJudgmentID=45059).
+
+**b.40** On j.25, the opponent's weakest precedent-based proposition is that Ayodhya's interpretation automatically resolves the Act's factual application here: it does not decide the Shahi Idgah site's 15 August 1947 character. Proof: [Ayodhya judgment, Supreme Court](https://api.sci.gov.in/supremecourt/2010/36350/36350_2010_1_1502_18205_Judgement_09-Nov-2019.pdf); [Allahabad High Court judgment](https://elegalix.allahabadhighcourt.in/elegalix/WebDownloadOriginalHCJudgmentDocument.do?translatedJudgmentID=45059).
+
+**b.41** On j.26, accepting that rule does not decide the case now: the Allahabad High Court allowed the suits past preliminary rejection while leaving religious character and merits for evidence. Proof: [Allahabad High Court judgment](https://elegalix.allahabadhighcourt.in/elegalix/WebDownloadOriginalHCJudgmentDocument.do?translatedJudgmentID=45059).
+
+**b.42** On j.27, our strongest remaining point is the 1815 title record: the High Court recites the 13.37-acre auction to Raja Patnimal and dismissal of challenges to his ownership, requiring the parcel's scope to be determined rather than displaced by possession alone. Proof: [Allahabad High Court judgment](https://elegalix.allahabadhighcourt.in/elegalix/WebDownloadOriginalHCJudgmentDocument.do?translatedJudgmentID=45059).
+
+**b.43** On j.28, the closing record establishes that the 13.37-acre Katra Keshav Dev site was auctioned in 1815 to Raja Patnimal and that earlier challenges to Patnimal and his heirs were adjudicated or dismissed; the Court must identify the auctioned parcel and whether the 1968 settlement surrendered any part of that land. Proof: [Allahabad High Court, 14 December 2023](https://www.allahabadhighcourt.in/ILR/ilr-2023/Dec2023.pdf); [The Hindu chronology](https://www.thehindu.com/news/national/krishna-janmabhoomi-and-shahi-idgah-timeline-history-compromise-legal-battle/article67871384.ece/amp).
+
+**b.44** The historical chain and present evidentiary record require a commissioner/field examination: the 1618 and Aurangzeb-era sequence is documented in secondary history and gazette-derived material, while architectural motifs and alleged temple fabric are pleadings until scientifically examined. On the civil standard of proof, these matters collectively make a trial on title, authority and religious character both necessary and capable of proof. Proof: [The Hindu chronology](https://www.thehindu.com/news/national/krishna-janmabhoomi-and-shahi-idgah-timeline-history-compromise-legal-battle/article67871384.ece/amp); [Allahabad High Court judgment](https://elegalix.allahabadhighcourt.in/elegalix/WebDownloadOriginalHCJudgmentDocument.do?translatedJudgmentID=45059).
+
+**b.45** The 1968 compromise remains attacked, not finally upheld: the High Court's 2024 ruling held the suits maintainable and left authority, limitation and merits for evidence, while Supreme Court principles require a valid manager, proper representation, and proper procedure for any decree challenge. We have shown the real factual dispute: whether the Seva Sangh was authorized to bind Bhagwan and transfer or relinquish endowment land. Proof: [Bishwanath, Supreme Court](https://indiankanoon.org/doc/5609aabfe4b014971140adee); [Jadu Gopal, Supreme Court](https://indiankanoon.org/doc/477701); [Allahabad High Court judgment](https://elegalix.allahabadhighcourt.in/elegalix/WebDownloadOriginalHCJudgmentDocument.do?translatedJudgmentID=45059).
+
+**b.46** Under limitation, no court should resolve the controversy as though mere passage of time conclusively bars it: Article 59 runs from first knowledge of the facts entitling cancellation, and each suit and prayer must be individually classified. That issue, together with any fraud or concealment, requires evidence and should not convert the maintainability ruling into a merits finding. Proof: [Supreme Court judgment, 29 April 2025](https://api.sci.gov.in/supremecourt/2021/3247/3247_2021_13_1501_61288_Judgement_29-Apr-2025.pdf); [Allahabad High Court judgment](https://elegalix.allahabadhighcourt.in/elegalix/WebDownloadOriginalHCJudgmentDocument.do?translatedJudgmentID=45059).
+
+**b.47** Sections 3 and 4 of the Places of Worship Act prevent alteration of a place of worship if the pleaded relief changes the character existing on 15 August 1947; however, that statutory issue depends on proving the site's actual character then, which is not established by the 2024 maintainability ruling or possession alone. The Act neither supplies the missing title deed nor lawfully defeats a proved pre-existing proprietary or possessory claim within its exceptions. Proof: [Places of Worship Act, ss. 3-5](https://www.indiacode.nic.in/bitstream/123456789/15329/1/places_of_worship_%28special_provisions%29_act%2C_1991.pdf); [Ayodhya judgment](https://api.sci.gov.in/supremecourt/2010/36350/36350_2010_1_1502_18205_Judgement_09-Nov-2019.pdf).
+
+**b.48** Final plea: enter judgment only after a parcel-specific, evidence-based determination of the 1815 title, 1968 signatory authority and decree scope, limitation, the 1947 character and any legally applicable exception. Cancel or set aside the unlawful compromise and decrees if the plaintiff proves want of authority or proper representation, direct a scientific commissioner/ASI examination of the 13.37-acre claim, restore Bhagwan Shrikrishna Virajman's title to the whole proved temple land and prevent continued encroachment on the deity's endowment. Proof: [Allahabad High Court judgment](https://elegalix.allahabadhighcourt.in/elegalix/WebDownloadOriginalHCJudgmentDocument.do?translatedJudgmentID=45059); [Bishwanath, Supreme Court](https://indiankanoon.org/doc/5609aabfe4b014971140adee).
